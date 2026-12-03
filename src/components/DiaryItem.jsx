@@ -29,4 +29,4 @@ const DiaryItem = ({ id, emotionId, createdDate, content }) => {
     )
 }
 
-export default DiaryItem
+export default DiaryItem 

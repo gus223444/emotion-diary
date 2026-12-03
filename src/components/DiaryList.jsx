@@ -23,4 +23,4 @@ const DiaryList = ({data}) => {
     )
 }
 
-export default DiaryList
+export default DiaryList 

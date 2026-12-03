@@ -13,4 +13,4 @@ export const getEmotionImage=(emotionId)=>{
         case 5 :return emotion5;
         default:return null
     }
-}
+} 
