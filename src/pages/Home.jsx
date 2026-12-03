@@ -3,6 +3,7 @@ import Header from './../components/Header'
 import Button from './../components/Button'
 import DiaryList from '../components/DiaryList'
 import { DiaryStateContext } from '../App'
+import '../App.css'
 const Home = () => {
     const [pivotDate, setPivotDate] = useState(new Date())
     const data = useContext(DiaryStateContext)
@@ -36,6 +37,7 @@ const Home = () => {
 
     return (
         <div>
+            <h1>오늘의 식단 일기</h1>
             <Header
                 leftChild={<Button text="<" onClick={onDecreamentMonth} />}
                 title={`${pivotDate.getFullYear()}년 ${pivotDate.getMonth() + 1}월`}
