@@ -65,23 +65,23 @@ function App() {
   }, [])
 
 
-  const onCreate = (createDate, emotionId, content) => {
+  const onCreate = (createdDate, emotionId, content) => {
     dispatch({
       type: 'CREATE',
       data: {
         id: idRef.current++,
-        createDate,
+        createdDate,
         emotionId,
         content
       }
     })
   }
-  const onUpdate = (id, createDate, emotionId, content) => {
+  const onUpdate = (id, createdDate, emotionId, content) => {
     dispatch({
       type: "UPDATE",
       data: {
         id,
-        createDate,
+        createdDate,
         emotionId,
         content
       }
@@ -100,7 +100,7 @@ function App() {
   return (
 
     <DiaryStateContext.Provider value={data}>
-      <DiaryDispatchContext.Provider value={{onCreate,onUpdate,onDelete}}>
+      <DiaryDispatchContext.Provider value={{ onCreate, onUpdate, onDelete }}>
 
         <Routes>
           <Route path='/' element={<Home />} />
@@ -115,4 +115,4 @@ function App() {
   )
 }
 
-export default App 
+export default App
