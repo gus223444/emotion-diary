@@ -4,6 +4,9 @@ import Button from './Button'
 import EmotionItem from './EmotionItem'
 import { useNavigate } from 'react-router-dom'
 import { emotionList } from '../util/constants'
+import { getStringDate } from '../util/getStringDate'
+import { foodList } from '../util/constants'
+import FoodItem from './FoodItem'
 
 const Editor = ({ initData, onSubmit }) => {
     const nav = useNavigate()
@@ -45,7 +48,9 @@ const Editor = ({ initData, onSubmit }) => {
         <div className='Editor'>
             <section className="date-section">
                 <h4>오늘의 날짜</h4>
-                <input type="date" name='createdDate' onChange={onChangeInput} />
+                <input type="date" 
+                value={getStringDate(input.createdDate)}
+                name='createdDate' onChange={onChangeInput} />
             </section>
             <section className="emotion-section">
                 {emotionList.map((item) => (
@@ -63,8 +68,24 @@ const Editor = ({ initData, onSubmit }) => {
                     />
                 ))}
             </section>
+            <section className="emotion-section">
+                {foodList.map((item) => (
+                    <FoodItem
+                        key={item.foodId} {...item}
+                        isSelected={item.foodId == input.foodId}
+                        onClick={() =>
+                            onChangeInput({
+                                target: {
+                                    name: 'foodId',
+                                    value: item.foodId
+                                }
+                            })
+                        }
+                    />
+                ))}
+            </section>
             <section className="content-section">
-                <h4>오늘의 일기</h4>
+                <h4>오늘의 식단 일기</h4>
                 <textarea name='content'
                     value={input.content}
                     onChange={onChangeInput}
