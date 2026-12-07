@@ -22,5 +22,20 @@
 
 .FoodItem.item_on_3 {
     color: white;
-    background-color: rgb(45, 42, 189);
+    background-color: rgb(53, 50, 228);
+}
+
+.dark .FoodItem.item_on_1 {
+    color: white;
+    background-color: rgb(175, 106, 15);
+}
+
+.dark .FoodItem.item_on_2 {
+    color: white;
+    background-color: rgb(170, 138, 8);
+}
+
+.dark .FoodItem.item_on_3 {
+    color: white;
+    background-color: rgb(28, 26, 121);
 }

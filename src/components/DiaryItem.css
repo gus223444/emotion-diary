@@ -20,25 +20,6 @@
     width: 50%;
 }
 
-.img-section.bg-1 {
-    background-color: rgb(100, 201, 100);
-}
-
-.img-section.bg-2 {
-    background-color: rgb(157, 215, 114);
-}
-
-.img-section.bg-3 {
-    background-color: rgb(253, 206, 23);
-}
-
-.img-section.bg-4 {
-    background-color: rgb(253, 132, 70);
-}
-
-.img-section.bg-5 {
-    background-color: rgb(253, 86, 95);
-}
 .info-section{
     flex: 1;
     cursor: pointer;
@@ -64,14 +45,84 @@
     width: 50%;
 }
 
+.img-section.bg-1{
+    color: white;
+    background-color: rgb(191, 81, 255);
+}
+
+.img-section.bg-2{
+    color: white;
+    background-color: rgb(49, 122, 218);
+}
+
+.img-section.bg-3 {
+    color: white;
+    background-color: rgb(253, 180, 70);
+}
+
+.img-section.bg-4 {
+    color: white;
+    background-color: rgb(253, 132, 70);
+}
+
+.img-section.bg-5{
+    color: white;
+    background-color: rgb(253, 86, 95);
+}
+
+.dark .img-section.bg-1{
+    color: white;
+    background-color: rgb(103, 43, 138);
+}
+
+.dark .img-section.bg-2{
+    color: white;
+    background-color: rgb(29, 74, 133);
+
+}
+
+.dark .img-section.bg-3{
+    color: white;
+    background-color: rgb(170, 139, 16);
+}
+
+.dark .img-section.bg-4{
+    color: white;
+    background-color: rgb(150, 77, 40);
+}
+
+.dark .img-section.bg-5{
+    color: white;
+    background-color: rgb(158, 54, 59);
+}
+
+
 .food-section.bg-1 {
+    color: white;
     background-color: rgb(253, 153, 23);
 }
 
 .food-section.bg-2 {
-    background-color: rgb(248, 182, 58);
+    color: white;
+    background-color: rgb(245, 198, 12);
 }
 
 .food-section.bg-3 {
-    background-color: rgb(45, 42, 189);
+    color: white;
+    background-color: rgb(53, 50, 228);
+}
+
+.dark .food-section.bg-1 {
+    color: white;
+    background-color: rgb(175, 106, 15);
+}
+
+.dark .food-section.bg-2 {
+    color: white;
+    background-color: rgb(170, 138, 8);
+}
+
+.dark .food-section.bg-3 {
+    color: white;
+    background-color: rgb(28, 26, 121);
 }

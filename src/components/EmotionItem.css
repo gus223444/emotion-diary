@@ -12,17 +12,17 @@
 
 .EmotionItem.item_on_1 {
     color: white;
-    background-color: rgb(100, 201, 100);
+    background-color: rgb(191, 81, 255);
 }
 
 .EmotionItem.item_on_2 {
     color: white;
-    background-color: rgb(157, 215, 114);
+    background-color: rgb(49, 122, 218);
 }
 
 .EmotionItem.item_on_3 {
     color: white;
-    background-color: rgb(253, 206, 23);
+    background-color: rgb(253, 180, 70);
 }
 
 .EmotionItem.item_on_4 {
@@ -33,4 +33,30 @@
 .EmotionItem.item_on_5 {
     color: white;
     background-color: rgb(253, 86, 95);
+}
+
+.dark .EmotionItem.item_on_1 {
+    color: white;
+    background-color: rgb(103, 43, 138);
+}
+
+.dark .EmotionItem.item_on_2 {
+    color: white;
+    background-color: rgb(29, 74, 133);
+
+}
+
+.dark .EmotionItem.item_on_3 {
+    color: white;
+    background-color: rgb(170, 139, 16);
+}
+
+.dark .EmotionItem.item_on_4 {
+    color: white;
+    background-color: rgb(150, 77, 40);
+}
+
+.dark .EmotionItem.item_on_5 {
+    color: white;
+    background-color: rgb(158, 54, 59);
 }
