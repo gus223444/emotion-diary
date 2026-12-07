@@ -12,6 +12,7 @@ const New = () => {
         onCreate(
             input.createdDate.getTime(),
             input.emotionId,
+            input.foodId,
             input.content
         )
         nav('/', { replace: true })

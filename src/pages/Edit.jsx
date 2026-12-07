@@ -25,6 +25,7 @@ const Edit = () => {
                 id,
                 input.createdDate,
                 input.emotionId,
+                input.foodId,
                 input.content
             )
             nav('/', { replace: true })
