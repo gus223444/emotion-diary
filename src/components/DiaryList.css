@@ -16,3 +16,12 @@
 .DiaryList .menu-bar button {
     flex: 1;
 }
+
+.input-search {
+    display: flex;
+}
+.search{
+    flex: 1;
+    font-size: 18px;
+    padding: 5px;
+}

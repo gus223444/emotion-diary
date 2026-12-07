@@ -45,7 +45,9 @@ const DiaryList = ({ data }) => {
                 </select>
                 <Button text="새 일기 쓰기" type="POSITIVE" onClick={() => nav('/new')} />
             </div>
+            <div className='input-search'>
             <input type="text" className='search' placeholder='일기내용 검색' value={search} onChange={onChangeSearch} />
+            </div>
             <div className="list-wrapper">
                 {sortData.map((item) => (
 
