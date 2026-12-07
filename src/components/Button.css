@@ -17,3 +17,9 @@
     background-color: rgb(253, 86, 95);
     color: #fff;
 }
+.dark .Button.POSITIVE {
+    background-color: rgb(71, 161, 71);
+}
+.dark .Button.NEGATIVE {
+    background-color: rgb(194, 46, 53);
+}
