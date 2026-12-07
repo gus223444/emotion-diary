@@ -12,5 +12,4 @@ const FoodItem = ({ foodId, foodName, isSelected, onClick }) => {
     )
 }
 
-
 export default FoodItem

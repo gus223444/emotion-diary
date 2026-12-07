@@ -1,7 +1,7 @@
 export const emotionList = [
     {
         emotionId: 1,
-        emotionName: '맛집'
+        emotionName: '엄청 맛있음'
     },
     {
         emotionId: 2,
@@ -17,7 +17,7 @@ export const emotionList = [
     },
     {
         emotionId: 5,
-        emotionName: '끔찍함'
+        emotionName: '엄청 맛없음'
     }
 ]
 

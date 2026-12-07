@@ -3,7 +3,8 @@ import './DiaryItem.css'
 import { getEmotionImage } from './../util/getEmotionImage'
 import Button from './Button'
 import { useNavigate } from 'react-router-dom'
-const DiaryItem = ({ id, emotionId, createdDate, content }) => {
+import { getFoodImage } from './../util/getFoodImage'
+const DiaryItem = ({ id, emotionId, createdDate, content, foodId }) => {
 
     const nav = useNavigate()
 
@@ -13,6 +14,11 @@ const DiaryItem = ({ id, emotionId, createdDate, content }) => {
                 onClick={() => nav(`/diary/${id}`)}
             >
                 <img src={getEmotionImage(emotionId)} alt="emotion icon" />
+            </div>
+            <div className={`food-section bg-${foodId}`}
+                onClick={() => nav(`/diary/${id}`)}
+            >
+                <img src={getFoodImage(foodId)} alt="food icon" />
             </div>
             <div className="info-section"
                 onClick={() => nav(`/diary/${id}`)}

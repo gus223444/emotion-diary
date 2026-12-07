@@ -39,13 +39,37 @@
     background-color: rgb(253, 86, 95);
 }
 
+.food-img-wrapper {
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    align-content: center;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.food-img-wrapper.img-1 {
+    background-color: rgb(253, 153, 23);
+}
+
+.food-img-wrapper.img-2 {
+    background-color: rgb(248, 182, 58);
+}
+
+.food-img-wrapper.img-3 {
+    background-color: rgb(45, 42, 189);
+}
 
 .content-wrapper {
-    background-color: #e3e3e3;
+    background-color: var(--soft-bg);
     padding: 20px;
     font-size: 20px;
     min-height: 100px;
     text-align: left;
     border-radius: 10px;
+}
 
+.image{
+    display: flex;
 }

@@ -13,6 +13,7 @@ const Editor = ({ initData, onSubmit }) => {
     const [input, setInput] = useState({
         createdDate: new Date(),
         emotionId: 3,
+        foodId:2,
         content: ""
     })
 
@@ -68,7 +69,7 @@ const Editor = ({ initData, onSubmit }) => {
                     />
                 ))}
             </section>
-            <section className="emotion-section">
+            <section className="food-section">
                 {foodList.map((item) => (
                     <FoodItem
                         key={item.foodId} {...item}

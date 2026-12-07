@@ -6,16 +6,16 @@ import Viewer from '../components/Viewer'
 import useDiary from '../hooks/useDiary'
 import { getStringDate } from '../util/getStringDate'
 import useTitle from '../hooks/useTitle'
-
 const Diary = () => {
     const { id } = useParams()
     const nav = useNavigate()
     const curDiaryItem = useDiary(id)
-useTitle (`${id}번의 다이어리`)
+
+    useTitle(`${id}번의 감정일기 보기`)
     if (!curDiaryItem) {
         return <div>불러오는 중....</div>
     }
-    const { createdDate, emotionId,foodId, content } = curDiaryItem
+    const { createdDate, emotionId, foodId, content } = curDiaryItem
     const title = getStringDate(new Date(createdDate))
 
     return (
