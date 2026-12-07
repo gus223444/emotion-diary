@@ -27,7 +27,7 @@ useTitle (`${id}번의 다이어리`)
                     onClick={() => nav(`/edit/${id}`)} />}
                 title={title}
             />
-            <Viewer emotionId={emotionId} content={content} />
+            <Viewer emotionId={emotionId} foodId={foodId} content={content} />
         </div>
     )
 }
